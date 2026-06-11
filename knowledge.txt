@@ -1,0 +1,4 @@
+RAG stands for Retrieval Augmented Generation.
+It combines information retrieval with large language models.
+Chunking strategy impacts retrieval accuracy.
+MMR improves diversity in document selection.
